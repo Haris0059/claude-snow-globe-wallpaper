@@ -1,0 +1,7 @@
+#!/bin/sh
+# Turn the wallpaper off if it is running, on if it is not.
+if systemctl --user is-active -q snow-globe-wallpaper; then
+    systemctl --user stop snow-globe-wallpaper
+else
+    systemctl --user start snow-globe-wallpaper
+fi
